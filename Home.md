@@ -18,18 +18,12 @@ Welcome to the course-fish546-2017 wiki!
 [@uw](https://drive.google.com/a/uw.edu/file/d/0BwVK83sm6XQGWGNZUmlLckdZU1E/view?usp=sharing)
 
 ## Grading
-- Quizzes (10✖️3) = 30  **DUE Friday Midnight**
-- Project Progress (10✖️3) = 30 **DUE Friday Midnight** 
-- Draft Product (Week 5) = 15
-- Final Product (Week 10) = 25     
-➡️ [_conversion_](https://raw.githubusercontent.com/sr320/LabDocs/master/GradeScale.txt)
-
 
 ---
 
-##Getting Started
+## Getting Started
 
-###Please get an account with following online services:
+### Please get an account with following online services:
 
 * [GitHub](https://github.com)
 * [Cyverse](http://www.cyverse.org/)
