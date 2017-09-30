@@ -1,5 +1,4 @@
-Welcome to the course-fish546-2017 wiki!
-
+## Meeting Time: Th	9:30 – 11:20AM	FTR 203	
 
 
 
