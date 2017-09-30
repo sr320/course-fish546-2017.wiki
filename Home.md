@@ -1,4 +1,4 @@
-## Meeting Time: Th	9:30 – 11:20AM	FTR 203	
+## Meeting Time: Th	9:30 – 11:20AM	FTR 230
 
 
 
